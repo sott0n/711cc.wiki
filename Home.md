@@ -26,7 +26,7 @@ Welcome to the 711cc wiki!
 | x18-27   | s2-11    | saved registers                    | Callee |
 | x28-31   | t3-6     | temporary registers                | Caller |
 
-
+### Assembler Directives
 | Directive    | Arguments                      | Description
 | ------------ | ------------------------------ | ---------------
 | .align       | integer                        | align to power of 2 (alias for .p2align)
